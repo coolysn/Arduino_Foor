@@ -28,7 +28,7 @@
 </svg>
 <header>
   <h1>Gonsiori – Vesivärava ristmik</h1>
-  <span class="sub">Fooride simulatsioon · füüsilised foorid A1, A2 ja B (Arduino), jalakäijate foorid J1–J3 (veeb)</span>
+  <span class="sub">Fooride simulatsioon · füüsilised foorid A1 ja B1 (Arduino), A2, B2 ja jalakäijate foorid J1–J3 (veeb)</span>
 </header>
 
 <main>
@@ -45,17 +45,19 @@
           <marker id="hCar" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3" markerHeight="3" orient="auto"><path d="M0 0L10 5L0 10z" fill="#19b85a"/></marker>
           <marker id="hPed" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ffffff"/></marker>
         </defs>
-        <!-- Grupp A: A1 läänest itta, A2 idast läände (otse + parempööre) -->
+        <!-- Grupp A: A1 läänest itta, 1 rada (otse + parempööre); A2 idast läände, 2 rada (ainult otse, parempööre keelatud) -->
         <g id="flow-A" class="car">
-          <path d="M14 55 H84" marker-end="url(#hCar)"/>
-          <path d="M30 55 Q45 55 45 70 V82" marker-end="url(#hCar)"/>
-          <path d="M86 45 H16" marker-end="url(#hCar)"/>
-          <path d="M70 45 Q55 45 55 30 V18" marker-end="url(#hCar)"/>
+          <path d="M14 58 H84" marker-end="url(#hCar)"/>
+          <path d="M30 58 Q45 58 45 70 V82" marker-end="url(#hCar)"/>
+          <path d="M86 42 H16" marker-end="url(#hCar)"/>
+          <path d="M86 50 H16" marker-end="url(#hCar)"/>
         </g>
-        <!-- Grupp B: Vesivärava lõunast põhja (otse + parempööre) -->
+        <!-- Grupp B: B1 Vesivärava põhjast lõunasse, B2 J. Vilmsi lõunast põhja (otse + parempööre) -->
         <g id="flow-B" class="car">
+          <path d="M45 14 V84" marker-end="url(#hCar)"/>
+          <path d="M45 26 Q45 42 30 42 H16" marker-end="url(#hCar)"/>
           <path d="M55 86 V16" marker-end="url(#hCar)"/>
-          <path d="M55 72 Q55 55 70 55 H84" marker-end="url(#hCar)"/>
+          <path d="M55 72 Q55 58 70 58 H84" marker-end="url(#hCar)"/>
         </g>
         <!-- Jalakäijad: kahesuunaline nool üle ülekäigu -->
         <g id="flow-J1" class="ped"><path d="M42 31.5 H58" marker-start="url(#hPed)" marker-end="url(#hPed)"/></g>
@@ -65,21 +67,26 @@
       <!-- ülekäigurajad -->
       <div class="zebra"   style="left:40%; top:28%; width:20%; height:7%"></div>  <!-- J1: üle Vesivärava (põhja pool) -->
       <div class="zebra v" style="left:28%; top:38%; width:8%; height:24%"></div>  <!-- J2: üle Gonsiori (lääne pool) -->
-      <div class="zebra"   style="left:40%; top:65%; width:20%; height:7%"></div>  <!-- J3: üle Vesivärava (lõuna pool) -->
+      <div class="zebra"   style="left:40%; top:65%; width:20%; height:7%"></div>  <!-- J3: üle J. Vilmsi (lõuna pool) -->
       <span class="label" style="left:3%; top:39%">Gonsiori</span>
       <span class="label" style="left:41%; top:3%; writing-mode: vertical-rl">Vesivärava</span>
+      <span class="label" style="left:41%; top:76%; writing-mode: vertical-rl">J. Vilmsi</span>
 
-      <!-- Autode foorid: A1 ja A2 = grupp A (sama tsükkel), B = grupp B -->
+      <!-- Autode foorid: A1 ja A2 = grupp A, B1 ja B2 = grupp B (sama tsükkel grupi sees) -->
       <div class="tl" id="tl-A1" style="left:20%; top:64%"><div class="lamp r"></div><div class="lamp y"></div><div class="lamp g"></div><div class="name">A1</div></div>
       <div class="tl" id="tl-A2" style="left:74%; top:21%"><div class="lamp r"></div><div class="lamp y"></div><div class="lamp g"></div><div class="name">A2</div></div>
-      <div class="tl" id="tl-B"  style="left:62%; top:75%"><div class="lamp r"></div><div class="lamp y"></div><div class="lamp g"></div><div class="name">B</div></div>
+      <div class="tl" id="tl-B"  style="left:33%; top:7%"><div class="lamp r"></div><div class="lamp y"></div><div class="lamp g"></div><div class="name">B1</div></div>
+      <div class="tl" id="tl-B2" style="left:62%; top:75%"><div class="lamp r"></div><div class="lamp y"></div><div class="lamp g"></div><div class="name">B2</div></div>
+
+      <!-- Liiklusmärk A2 juures: parempööre keelatud (Street View, juuli 2024) -->
+      <div class="sign-noright" style="left:82%; top:22%" title="Parempööre keelatud">↱</div>
 
       <!-- Jalakäijate foorid kaardil -->
       <div class="pl" id="map-J1" style="left:62%; top:24%"><div class="lamp r"><svg class="ico"><use href="#ico-seis"/></svg></div><div class="lamp g"><svg class="ico"><use href="#ico-kond"/></svg></div><div class="name">J1</div></div>
       <div class="pl" id="map-J2" style="left:29%; top:23%"><div class="lamp r"><svg class="ico"><use href="#ico-seis"/></svg></div><div class="lamp g"><svg class="ico"><use href="#ico-kond"/></svg></div><div class="name">J2</div></div>
       <div class="pl" id="map-J3" style="left:33%; top:65%"><div class="lamp r"><svg class="ico"><use href="#ico-seis"/></svg></div><div class="lamp g"><svg class="ico"><use href="#ico-kond"/></svg></div><div class="name">J3</div></div>
     </div>
-    <p class="note">Skeem on lihtsustatud. Fooride ja ülekäikude asukohti saab muuta HTML-is (style="left/top").</p>
+    <p class="note">Skeem on lihtsustatud. A2 suunal on parempööre keelatud. Gonsiori: kesklinna suunas 2 rada, Lasnamäe suunas 1 rada (muutsuunaline liiklus lõpetati 2026. aasta juunis). Öösel vilgub kollane ja Vesivärava (B) annab teed. Ratturid kasutavad jalakäijate foore.</p>
   </section>
 
   <section style="display:grid; gap:20px; align-content:start">

@@ -18,7 +18,7 @@
 
   Ühendused (fooriLED-moodulid, takistid on moodulil juba olemas):
     Moodul A (grupp A, näitab A1 ja A2):  pin 9 = R,  pin 8 = Y,  pin 7 = G
-    Moodul B (grupp B):                   pin 10 = R, pin 11 = Y, pin 12 = G
+    Moodul B (grupp B, B1 Vesivärava põhjast; B2 J. Vilmsi on ainult veebis): pin 10 = R, pin 11 = Y, pin 12 = G
     Mõlema mooduli GND -> leivalaua sinine (−) rada -> Arduino GND.
     Pinnid 2, 3, 4 = A2 jaoks varuks (füüsilist moodulit pole, võib jätta tühjaks).
     Pinnid 5 ja 6 hoitakse kustus (vana kodutöö jalakäija foor).

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" font-family="Segoe UI, Arial, sans-serif">
+<title>Foorikarbi lõikeplaan papist (üks karp, mõõdud mm)</title>
+<rect width="680" height="430" fill="#ffffff"/>
+<text x="40" y="42" text-anchor="start" font-size="14" font-weight="700" fill="#1d1d1f">Külgede riba 26 × 222 mm</text>
+<text x="196" y="60" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b70">78</text>
+<text x="252" y="60" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b70">106</text>
+<text x="408" y="60" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b70">184</text>
+<text x="464" y="60" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b70">212</text>
+<rect x="40" y="66" width="444" height="52" rx="2" fill="#f1efe8" stroke="#8a877f"/>
+<line x1="196" y1="66" x2="196" y2="118" stroke="#1d1d1f" stroke-dasharray="4 3"/>
+<line x1="252" y1="66" x2="252" y2="118" stroke="#1d1d1f" stroke-dasharray="4 3"/>
+<line x1="408" y1="66" x2="408" y2="118" stroke="#1d1d1f" stroke-dasharray="4 3"/>
+<line x1="464" y1="66" x2="464" y2="118" stroke="#1d1d1f" stroke-dasharray="4 3"/>
+<circle cx="436" cy="92" r="10" fill="#fae0d6" stroke="#d85a30"/>
+<text x="492" y="96" text-anchor="start" font-size="12" font-weight="400" fill="#6b6b70">liimiklapp 10</text>
+<text x="118" y="136" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b70">külg 78</text>
+<text x="224" y="136" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b70">ülemine 28</text>
+<text x="330" y="136" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b70">külg 78</text>
+<text x="436" y="136" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b70">alumine 28 (auk Ø10)</text>
+<text x="40" y="166" text-anchor="start" font-size="14" font-weight="700" fill="#1d1d1f">Paneelid 31 × 81 mm</text>
+<rect x="40" y="176" width="62" height="162" rx="2" fill="#f1efe8" stroke="#8a877f"/>
+<circle cx="71" cy="206" r="6" fill="#fff" stroke="#1d1d1f"/>
+<circle cx="71" cy="242" r="6" fill="#fff" stroke="#1d1d1f"/>
+<circle cx="71" cy="278" r="6" fill="#fff" stroke="#1d1d1f"/>
+<rect x="122" y="176" width="62" height="162" rx="2" fill="#f1efe8" stroke="#8a877f"/>
+<circle cx="153" cy="206" r="6" fill="#fff" stroke="#1d1d1f"/>
+<circle cx="153" cy="242" r="6" fill="#fff" stroke="#1d1d1f"/>
+<circle cx="153" cy="278" r="6" fill="#fff" stroke="#1d1d1f"/>
+<rect x="204" y="176" width="62" height="162" rx="2" fill="#f1efe8" stroke="#8a877f"/>
+<text x="73" y="356" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b70">esipaneel 1</text>
+<text x="73" y="372" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b70">augud Ø6</text>
+<text x="155" y="356" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b70">esipaneel 2</text>
+<text x="155" y="372" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b70">augud Ø6</text>
+<text x="237" y="356" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b70">tagakaas</text>
+<text x="237" y="372" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b70">aukudeta</text>
+<text x="330" y="166" text-anchor="start" font-size="14" font-weight="700" fill="#1d1d1f">Külgvaade</text>
+<text x="372" y="261" text-anchor="end" font-size="12" font-weight="400" fill="#6b6b70">81 mm</text>
+<rect x="380" y="176" width="12" height="162" fill="#d3d1c7"/>
+<rect x="392" y="176" width="58" height="6" fill="#d3d1c7"/>
+<rect x="444" y="182" width="6" height="156" fill="#d3d1c7"/>
+<rect x="392" y="332" width="13" height="6" fill="#d3d1c7"/><rect x="425" y="332" width="19" height="6" fill="#d3d1c7"/>
+<rect x="392" y="186" width="22" height="112" rx="2" fill="#9fe1cb" stroke="#0f6e56"/>
+<circle cx="388" cy="206" r="5" fill="#e24b4a"/><circle cx="388" cy="242" r="5" fill="#ef9f27"/><circle cx="388" cy="278" r="5" fill="#639922"/>
+<rect x="397" y="300" width="12" height="18" rx="1" fill="#888780"/>
+<path d="M401 318 Q401 330 413 338 L413 402" fill="none" stroke="#d85a30" stroke-width="1.5"/>
+<path d="M405 318 Q406 330 417 338 L417 402" fill="none" stroke="#d85a30" stroke-width="1.5"/>
+<rect x="403" y="340" width="24" height="64" rx="2" fill="none" stroke="#8a877f" stroke-dasharray="3 3"/>
+<line x1="386" y1="190" x2="466" y2="196" stroke="#8a877f" stroke-dasharray="2 2"/>
+<text x="470" y="200" text-anchor="start" font-size="12" font-weight="400" fill="#6b6b70">Esipaneel 2 kihti</text>
+<line x1="410" y1="236" x2="466" y2="236" stroke="#8a877f" stroke-dasharray="2 2"/>
+<text x="470" y="240" text-anchor="start" font-size="12" font-weight="400" fill="#6b6b70">Moodul 56 × 21 × 11</text>
+<line x1="447" y1="276" x2="466" y2="276" stroke="#8a877f" stroke-dasharray="2 2"/>
+<text x="470" y="280" text-anchor="start" font-size="12" font-weight="400" fill="#6b6b70">Tagakaas, teibihing</text>
+<line x1="409" y1="309" x2="466" y2="309" stroke="#8a877f" stroke-dasharray="2 2"/>
+<text x="470" y="313" text-anchor="start" font-size="12" font-weight="400" fill="#6b6b70">Dupont-otsad, 15 mm</text>
+<line x1="425" y1="335" x2="466" y2="345" stroke="#8a877f" stroke-dasharray="2 2"/>
+<text x="470" y="349" text-anchor="start" font-size="12" font-weight="400" fill="#6b6b70">Kaabliauk Ø10</text>
+<line x1="427" y1="385" x2="466" y2="385" stroke="#8a877f" stroke-dasharray="2 2"/>
+<text x="470" y="389" text-anchor="start" font-size="12" font-weight="400" fill="#6b6b70">Juhtmed posti sisse</text>
+</svg>

@@ -1,9 +1,9 @@
 //  SEADED: saab kõiki aegu ja reegleid muuta
 const CONFIG = {
   modes: {
-    morning: { name: "Hommik", greenA: 40, greenB: 15, pedAuto: false },
+    morning: { name: "Hommik", greenA: 40, greenB: 15, pedAuto: false, minGreen: 20 },
     day: { name: "Lõuna", greenA: 25, greenB: 20, pedAuto: true },
-    evening: { name: "Õhtu",   greenA: 30, greenB: 25, pedAuto: true  },
+    evening: { name: "Õhtu",   greenA: 30, greenB: 25, pedAuto: true },
     night:   { name: "Öö" },
   },
   // Automaatse režiimi kellaajad (täistunnid). Ülejäänud aeg = öö.
@@ -13,14 +13,14 @@ const CONFIG = {
   allRed: 2,             // kõik punased faaside vahel (s)
   pedGreen: 7,           // jalakäija roheline (s)
   pedBlink: 4,           // jalakäija vilkuv roheline (s)
-  minGreenOnRequest: 12, // õhtul: nupp lühendab autode rohelist, aga mitte alla selle (s)
+  minGreenOnRequest: 12, // nupp lühendab teise grupi rohelist, aga mitte alla selle (s); režiimil võib olla oma minGreen
   heartbeatMs: 2000,     // kui tihti olekut Arduinole korratakse
   // Millise autogrupi rohelisega KOOS jalakäija roheliseks läheb.
   // NB! Kontrolli kohapeal ja muuda vajadusel.
   peds: {
     J1: { group: "A", label: "Üle Vesivärava (põhja pool)" },
     J2: { group: "B", label: "Üle Gonsiori (lääne pool)" },
-    J3: { group: "A", label: "Üle Vesivärava (lõuna pool)" },
+    J3: { group: "A", label: "Üle J. Vilmsi (lõuna pool)" },
   },
 };
 
@@ -47,6 +47,7 @@ const state = {
   phaseDur: CONFIG.allRed,
   requests: Object.fromEntries(pedIds.map(j => [j, false])), // nuppu vajutatud, ootab
   pedActive: Object.fromEntries(pedIds.map(j => [j, false])), // saab selles faasis rohelise
+  pedStart: Object.fromEntries(pedIds.map(j => [j, 0])),      // mitmendal sekundil faasist jalakäija roheline algas
 };
 
 function autoMode(date = new Date()) {
@@ -73,6 +74,7 @@ function startPhase(idx) {
       if (CONFIG.peds[j].group !== ph.group) continue;
       const go = modeCfg().pedAuto || state.requests[j];
       state.pedActive[j] = go;
+      state.pedStart[j] = 0;
       if (go) state.requests[j] = false;
     }
     // Roheline peab kestma vähemalt jalakäija aja
@@ -109,11 +111,18 @@ function tick() {
 
   if (state.mode !== "night") {
     const ph = PHASES[state.phaseIdx];
-    // Õhtul: kui keegi ootab teise grupi juures, lühendame praegust rohelist
-    if (ph.group && modeCfg().pedAuto) {
+    // Kui keegi ootab teise grupi juures, lühendame praegust rohelist (kõigis režiimides)
+    if (ph.group) {
       const otherWaiting = pedIds.some(j => state.requests[j] && CONFIG.peds[j].group !== ph.group);
       if (otherWaiting) {
-        state.phaseDur = Math.min(state.phaseDur, Math.max(elapsed(), CONFIG.minGreenOnRequest));
+        const minGreen = modeCfg().minGreen ?? CONFIG.minGreenOnRequest;
+        let keep = Math.max(elapsed(), minGreen);
+        // Ohutus: ei lõika ära jalakäijat, kes on just üle minemas
+        for (const j of pedIds) {
+          if (state.pedActive[j] && CONFIG.peds[j].group === ph.group)
+            keep = Math.max(keep, state.pedStart[j] + CONFIG.pedGreen + CONFIG.pedBlink + 1);
+        }
+        state.phaseDur = Math.min(state.phaseDur, keep);
       }
     }
     if (elapsed() >= state.phaseDur) startPhase((state.phaseIdx + 1) % PHASES.length);
@@ -126,7 +135,8 @@ function pedState(j) {
   if (state.mode === "night") return "OFF";
   const ph = PHASES[state.phaseIdx];
   if (ph.group === CONFIG.peds[j].group && state.pedActive[j]) {
-    const t = elapsed();
+    const t = elapsed() - state.pedStart[j];
+    if (t < 0) return "R";
     if (t < CONFIG.pedGreen) return "G";
     if (t < CONFIG.pedGreen + CONFIG.pedBlink) return "GB";
   }
@@ -137,6 +147,15 @@ function pressButton(j) {
   if (state.mode === "night") { logLine("ev", `● ${j} nupp – öörežiimis nupp ei tööta`); return; }
   const s = pedState(j);
   if (s === "G" || s === "GB" || state.requests[j]) return;
+  // Kui jalakäijaga paralleelsed autod on praegu rohelised ja aega jätkub, läheb jalakäija kohe roheliseks
+  const ph = PHASES[state.phaseIdx];
+  const need = CONFIG.pedGreen + CONFIG.pedBlink + 1;
+  if (ph.group === CONFIG.peds[j].group && state.phaseDur - elapsed() >= need) {
+    state.pedActive[j] = true;
+    state.pedStart[j] = elapsed();
+    logLine("ev", `● ${j} nupp vajutatud → kohe roheline`);
+    return;
+  }
   state.requests[j] = true;
   logLine("ev", `● ${j} nupp vajutatud → OOTA`);
 }
@@ -169,6 +188,7 @@ function render() {
   setCar(document.getElementById("tl-A1"), night ? "BLINK" : ph.A, nightBlink);
   setCar(document.getElementById("tl-A2"), night ? "BLINK" : ph.A, nightBlink);
   setCar(document.getElementById("tl-B"),  night ? "BLINK" : ph.B, nightBlink);
+  setCar(document.getElementById("tl-B2"), night ? "BLINK" : ph.B, nightBlink);
 
   // Liikumissuuna nooled: näha ainult rohelise ajal
   document.getElementById("flow-A").classList.toggle("show", !night && ph.A === "G");

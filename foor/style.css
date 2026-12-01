@@ -23,8 +23,11 @@
   .road-h, .road-v { position: absolute; background: var(--road); }
   .road-h { left: 0; right: 0; top: 38%; height: 24%; }
   .road-v { top: 0; bottom: 0; left: 40%; width: 20%; }
-  .road-h::after { content: ""; position: absolute; left: 0; right: 0; top: 50%;
+  /* Gonsiori: 3 rada – 2 kesklinna suunas (põhjapoolsed), 1 Lasnamäe suunas */
+  .road-h::before, .road-h::after { content: ""; position: absolute; left: 0; right: 0;
                    border-top: 2px dashed var(--line); opacity: .6; }
+  .road-h::before { top: 33.3%; }
+  .road-h::after  { top: 66.7%; }
   .road-v::after { content: ""; position: absolute; top: 0; bottom: 0; left: 50%;
                    border-left: 2px dashed var(--line); opacity: .6; }
   .center { position: absolute; left: 40%; top: 38%; width: 20%; height: 24%; background: var(--road); z-index: 1; }
@@ -104,3 +107,10 @@
 .lamp.r.on .ico { color: #ff3b30; }
 .lamp.g.on .ico { color: #2bd66f; }
 .lamp.g .ico { transform: ScaleX(-1)}
+
+/* Liiklusmärk: parempööre keelatud */
+.sign-noright { position: absolute; z-index: 4; width: 22px; height: 22px; border-radius: 50%;
+                background: #fff; border: 3px solid var(--red); display: grid; place-items: center;
+                font-size: 13px; font-weight: 800; color: #111; overflow: hidden; }
+.sign-noright::after { content: ""; position: absolute; width: 140%; height: 3px; background: var(--red);
+                       transform: rotate(-45deg); }
