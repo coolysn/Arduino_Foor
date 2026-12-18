@@ -13,7 +13,7 @@ const CONFIG = {
   pedGreen: 7,           // jalakäija roheline (s)
   pedBlink: 4,           // jalakäija vilkuv roheline (s)
   minGreenOnRequest: 12, // nupp lühendab teise grupi rohelist, aga mitte alla selle (s); režiimil võib olla oma minGreen
-  heartbeatMs: 2000,     // kui tihti olekut Arduinole korratakse
+  heartbeatMs: 2000,     // kui tihti olekut Arduinole korratakse, kui 5s jooksul puuddu siis kollase peale
   // Millise autogrupi rohelisega KOOS jalakäija roheliseks läheb.
   // NB! Kontrolli kohapeal ja muuda vajadusel.
   peds: {
