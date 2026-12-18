@@ -2,7 +2,7 @@
 
 Asjade interneti kursuse lõputöö: liiklussüsteemi simulatsioon. Autor: Sophia Nikolajevski.
 
-Projekt simuleerib Tallinnas Gonsiori ja Vesivärava tänava ristmikku Torupilli Selveri juures. Kaks autofoori (A1 ja B1) on füüsilised: need on LED-moodulid papist karpides ja neid juhib Arduino. Ülejäänud foorid on veebilehel: teine Gonsiori autofoor, ja kolm jalakäijate foori koos nupuga. Veebileht otsustab, mis tuli kuskil põleb, ja saadab füüsilistele fooridele käsud USB kaudu.
+Projekt simuleerib Tallinnas Gonsiori ja Vesivärava tänava ristmikku Torupilli Selveri juures. Kogu ristmik on veebilehel: neli autofoori ja kolm jalakäijate foori koos nupuga. Autofoor **A1** on lisaks füüsiline: fooriLED-moodul papist karbis, mida juhib Arduino Uno. Veebileht otsustab, mis tuli põleb, ja saadab füüsilisele foorile käsud USB kaudu.
 
 ## Sisukord
 
@@ -11,7 +11,7 @@ Projekt simuleerib Tallinnas Gonsiori ja Vesivärava tänava ristmikku Torupilli
 3. [Režiimid ja ajastus](#3-režiimid-ja-ajastus)
 4. [Elektriskeem](#4-elektriskeem)
 5. [Andmete liikumise skeem](#5-andmete-liikumise-skeem)
-6. [Füüsiline foor: karp ja alus](#6-füüsiline-foor-karp-ja-alus)
+6. [Füüsiline foor: karp](#6-füüsiline-foor-karp)
 7. [Installijuhend](#7-installijuhend)
 8. [Video kava](#8-video-kava)
 9. [Kursuse nõuete täitmine](#9-kursuse-nõuete-täitmine)
@@ -20,20 +20,21 @@ Projekt simuleerib Tallinnas Gonsiori ja Vesivärava tänava ristmikku Torupilli
 
 | Osa | Kus | Ülesanne |
 | --- | --- | --- |
-| A1 – Gonsiori, läänest | füüsiline (moodul A) | autofoor, grupp A |
+| A1 – Gonsiori, läänest | **füüsiline** (LED-moodul) ja veebis | autofoor, grupp A |
 | A2 – Gonsiori, idast | veebis | autofoor, grupp A (alati sama tuli mis A1), ainult otse |
-| B1 – Vesivärava, põhjast | füüsiline (moodul B) | autofoor, grupp B |
+| B1 – Vesivärava, põhjast | veebis | autofoor, grupp B |
 | B2 – J. Vilmsi, lõunast | veebis | autofoor, grupp B (alati sama tuli mis B1) |
 | J1, J2, J3 | veebis | jalakäijate foorid nupuga |
 | Veebileht `foor/` | Chrome või Edge | juht: faasid, režiimid, jalakäijad |
-| Arduino `foorid/foorid.ino` | Arduino Uno | täitja: süütab füüsiliste fooride tuled |
+| Arduino `foorid/foorid.ino` | Arduino Uno | täitja: süütab füüsilise foori A1 tuled |
 
 **Failid**
 
 - `foorid/foorid.ino` – Arduino kood
 - `foor/index.html`, `foor/style.css`, `foor/script.js` – veebileht
 - `ristmik.png` / `ristmik.svg` – ristmiku skeem
-- `docs/` – elektriskeem ja karbi lõikeplaan
+- `docs/elektriskeem.png` / `.svg` – elektriskeem
+- `docs/karp_loikeplaan.png` / `.svg` – foorikarbi lõikeplaan
 
 ## 2. Ristmik ja liiklussuunad
 
@@ -41,7 +42,7 @@ Projekt simuleerib Tallinnas Gonsiori ja Vesivärava tänava ristmikku Torupilli
 
 **Grupid.** A1 ja A2 on Gonsiori kaks suunda ning neil on alati sama tuli (grupp A). B1 (Vesivärava põhjast) ja B2 (J. Vilmsi lõunast) on ristuva tänava kaks suunda ning neil on samuti alati sama tuli (grupp B). Grupid A ja B ei ole kunagi korraga rohelised, ja Arduino keeldub sellist käsku täitmast.
 
-**Liiklus on parempoolne.** A1, B1 ja B2 tohivad sõita otse ja paremale. A2 (Gonsiori idast) tohib sõita ainult otse, sest parempööre Vesivärava tänavale on keelatud. Foor asub alati oma sõidusuuna paremal pool enne ristmikku.
+**Liiklus on parempoolne.** A1, B1 ja B2 tohivad sõita otse ja paremale. A2 (Gonsiori idast) tohib sõita ainult otse, sest parempööre Vesivärava tänavale on keelatud.
 
 **Jalakäijad** saavad rohelise koos selle autogrupiga, mille teed nad ei ületa:
 
@@ -51,95 +52,80 @@ Projekt simuleerib Tallinnas Gonsiori ja Vesivärava tänava ristmikku Torupilli
 | J2 | üle Gonsiori, lääne pool | B |
 | J3 | üle J. Vilmsi, lõuna pool | A |
 
-Parempöörajad sõidavad üle samal ajal rohelise saanud ülekäigu (A1 üle J3, B1 üle J2) ja peavad jalakäijale teed andma, nagu päris ristmikel. Ülekäikude kõrval on rattaülesõidud, nii et ratturid kasutavad samu foore mis jalakäijad.
+Parempöörajad sõidavad üle samal ajal rohelise saanud ülekäigu ja peavad jalakäijale teed andma, nagu päris ristmikel. Ülekäikude kõrval on rattaülesõidud, nii et ratturid kasutavad samu foore mis jalakäijad.
 
-### Kontroll Street View järgi (juuli 2024)
+**Kontroll Street View järgi (juuli 2024):** Gonsiori idapoolse suuna fooril on märk „parempööre keelatud”, Vesivärava suunal on märk „Anna teed” (öösel kollase vilkuri ajal on Gonsiori peatee), lõunast tuleb ristmikule J. Vilmsi tänav.
 
-| Mida pildil näha on | Mis projektis muutus |
-| --- | --- |
-| Gonsiori idapoolse suuna fooril on märk „parempööre keelatud” | A2 sõidab ainult otse: parempöörde nool on kaardilt eemaldatud ja A2 juurde on lisatud märk |
-| Vesivärava suunal on foori kõrval märk „Anna teed” | Öörežiimis, kui vilgub kollane, on Gonsiori peatee ja Vesivärava (B1) annab teed |
-| Vesivärava tuleb ristmikule põhjast, lõunast tuleb J. Vilmsi tänav | B1 on Vesivärava põhjast (füüsiline), lisatud B2 J. Vilmsi lõunast (veebis) |
-| Ülekäikude kõrval on punased rattaülesõidud | Ratturid kasutavad jalakäijate foore J1–J3 |
-| Gonsioril ei ole muutsuunalise raja foore | Muutsuunalist rada mudelis ei ole (vt allpool) |
-
-**Gonsiori sõidurajad.** Gonsioril on kolm sõidurada: kaks kesklinna suunas (läände, A2) ja üks Lasnamäe suunas (itta, A1). Varem oli keskmine rada muutsuunaline: hommikul oli see kesklinna suunas ja õhtul Lasnamäe suunas. Muutsuunaline liiklus lõpetati 2026. aasta juunis, nüüd on radade jaotus püsiv ja varasem märgistus on eemaldatud ([ERR](https://www.err.ee/1610057992/tallinnas-muutub-liikluskorraldus-mitmel-olulisel-teeloigul), [Postimees](https://www.postimees.ee/8494555/fotod-tallinn-lopetas-gonsiori-tanaval-kehtinud-muutsuunaliikluse)). Simulatsioon näitab praegust olukorda.
-
-Kahe raja tõttu mahub kesklinna suunas ühe rohelise ajal läbi rohkem autosid. See on üks põhjus, miks hommikurežiimis on Gonsiori roheline pikk (40 s).
+**Gonsiori sõidurajad.** Kesklinna suunas (läände, A2) on 2 rada ja Lasnamäe suunas (itta, A1) 1 rada. Muutsuunaline liiklus lõpetati 2026. aasta juunis ([ERR](https://www.err.ee/1610057992/tallinnas-muutub-liikluskorraldus-mitmel-olulisel-teeloigul), [Postimees](https://www.postimees.ee/8494555/fotod-tallinn-lopetas-gonsiori-tanaval-kehtinud-muutsuunaliikluse)).
 
 ## 3. Režiimid ja ajastus
 
 Režiim valitakse automaatselt arvuti kella järgi. Esitluse jaoks saab režiimi valida ka käsitsi veebilehe nuppudega.
 
+**Veebist juhitav:**
+- **Fooritsükli kestus:** väljad „A roheline” ja „B roheline” (15–120 s) ja nupp **Rakenda** muudavad praeguse režiimi aegu. Kui praegu põleb roheline, kehtib uus aeg kohe, aga üle minevat jalakäijat ei lõigata ära. Tsükkel = A + B + 2 × 3 s.
+- **Vilkuv kollane:** nupp **Öö**.
+- **Jalakäija ainult nupuga:** nupp **Hommik**. Selles režiimis saab jalakäija rohelise ainult siis, kui veebis vajutatakse tema nuppu.
+
 | Režiim | Kellaaeg | A roheline | B roheline | Jalakäijad | Tsükkel |
 | --- | --- | --- | --- | --- | --- |
-| Hommik | 06–10 | 40 s | 15 s | ainult nupuga | 69 s |
-| Päev | 10–16 | 25 s | 20 s | igas tsüklis | 59 s |
-| Õhtu | 16–23 | 30 s | 25 s | igas tsüklis | 69 s |
+| Hommik | 06–10 | 40 s | 15 s | ainult nupuga | 61 s |
+| Päev | 10–16 | 25 s | 20 s | igas tsüklis | 51 s |
+| Õhtu | 16–23 | 30 s | 25 s | igas tsüklis | 61 s |
 | Öö | 23–06 | kollane vilgub | kollane vilgub | kustus | – |
 
 **Põhjendused**
 
 - **Hommik:** palju autosid sõidab Gonsiori kaudu kesklinna ja jalakäijaid on vähe.
 - **Päev ja õhtu:** autosid on mõlemas suunas ning Selveri juures on palju jalakäijaid.
-- **Öö:** liiklust on vähe ja pole mõtet autosid punase taga hoida. Kollase vilkuri ajal kehtivad liiklusmärgid: Vesivärava suunal on „Anna teed”, nii et Gonsiori on peatee.
-
-**Kõigis režiimides kehtib:** kollane 3 s, punane + kollane 2 s, kõik punased faaside vahel 2 s, jalakäija roheline 7 s ja vilkuv roheline 4 s.
+- **Öö:** liiklust on vähe ja pole mõtet autosid punase taga hoida. Kollase vilkuri ajal kehtivad liiklusmärgid.
 
 ### Faasid
+
+Üleminekud on samaaegsed: kui üks grupp läheb kollaseks, läheb teine samal ajal punaseks + kollaseks, ja 3 sekundi pärast vahetuvad punane ja roheline samal hetkel.
 
 ```mermaid
 stateDiagram-v2
     direction LR
-    AG: A roheline<br>J1, J3 roheline
-    AY: A kollane
-    R1: kõik punased
-    BRY: B punane + kollane
-    BG: B roheline<br>J2 roheline
-    BY: B kollane
-    R2: kõik punased
-    ARY: A punane + kollane
-    AG --> AY
-    AY --> R1
-    R1 --> BRY
-    BRY --> BG
-    BG --> BY
-    BY --> R2
-    R2 --> ARY
-    ARY --> AG
+    AG: A roheline, B punane<br>J1, J3 roheline
+    AB: A kollane<br>B punane + kollane (3 s)
+    BG: B roheline, A punane<br>J2 roheline
+    BA: B kollane<br>A punane + kollane (3 s)
+    AG --> AB
+    AB --> BG
+    BG --> BA
+    BA --> AG
 ```
 
-### Jalakäija nupp
+### Jalakäija foor ja nupp
 
-1. Kui jalakäijaga paralleelsed autod on parajasti rohelised ja aega on jäänud vähemalt 12 s, läheb jalakäija foor kohe roheliseks.
-2. Muidu süttib „OOTA” ja teise grupi autode roheline lüheneb. Hommikul ei lähe roheline alla 20 s, päeval ja õhtul mitte alla 12 s.
-3. Jalakäija foor näitab 7 s rohelist, siis 4 s vilkuvat rohelist ja seejärel punast.
+Jalakäija foor töötab nagu autode foor: punane + kollane (2 s, koos autode üleminekuga) → roheline (7 s) → vilkuv roheline (4 s) → kollane (3 s) → punane. Jalakäijad saavad rohelise samal hetkel oma autogrupiga.
 
-Rohelist ei lühendata kunagi nii palju, et parajasti üle minev jalakäija jääks teele.
+1. Kui jalakäijaga paralleelsed autod on parajasti rohelised ja aega on jäänud vähemalt 17 s, alustab jalakäija foor kohe.
+2. Muidu süttib „OOTA” ja teise grupi autode roheline lüheneb: hommikul mitte alla 20 s, päeval ja õhtul mitte alla 12 s.
+3. Lühendamine ei lõika kunagi ära jalakäijat, kes on parasjagu üle minemas.
+4. Öörežiimis nupp ei tööta.
 
 ## 4. Elektriskeem
 
 ![Elektriskeem](docs/elektriskeem.png)
 
-Mõlemad LED-moodulid on Arduinoga ühendatud läbi leivaplaadi. Voolu piiravad takistid on mooduli plaadil, seega eraldi takisteid vaja ei ole. Toide tuleb arvutist USB kaudu.
+Füüsiline foor A1 on valmis fooriLED-moodul (56 × 21 × 11 mm, kolm 5 mm LED-i, ühine katood). See on Arduino Unoga ühendatud läbi leivalaua: mooduli juhtmed lähevad leivalaua ridadesse 12, 13 ja 14 ning sealt Arduino pinnidesse 9, 8 ja 7. Voolu piiravad takistid on mooduli plaadil. Toide tuleb arvutist USB kaudu.
 
-| Moodul | Mooduli pinn | Leivaplaat | Arduino |
+| Mooduli pinn | Leivalaud | Arduino | Juhtmed |
 | --- | --- | --- | --- |
-| A (A1) | R | a12 → e12 | pin 9 |
-| A (A1) | Y | a13 → e13 | pin 8 |
-| A (A1) | G | a14 → e14 | pin 7 |
-| B (B1, Vesivärava) | R | a3 → e3 | pin 10 |
-| B (B1, Vesivärava) | Y | a4 → e4 | pin 11 |
-| B (B1, Vesivärava) | G | a5 → e5 | pin 12 |
-| A ja B | GND | sinine (−) rada | GND |
+| R (punane) | rida 12 (a12 → e12) | pin 9 | emas-isas + isas-isas |
+| Y (kollane) | rida 13 (a13 → e13) | pin 8 | emas-isas + isas-isas |
+| G (roheline) | rida 14 (a14 → e14) | pin 7 | emas-isas + isas-isas |
+| GND | sinine (−) rada | GND | emas-isas + isas-isas |
 
-Pinnid 2, 3 ja 4 on varuks foori A2 jaoks, mis on praegu ainult veebis. Pinnid 5 ja 6 hoitakse LOW-olekus (need jäid vanast kodutööst).
+Mooduli pinnide järjekord plaadil on G, Y, R, GND.
 
 ## 5. Andmete liikumise skeem
 
 Iseseisvalt toimivaid üksusi on kaks.
-- **Veebileht** on juht: see arvutab faasid, režiimi, ja jalakäijate fooride oleku. Simulatsioon töötab ka ilma Arduinota.
-- **Arduino** on täitja: see süütab tuled vastavalt käskudele. Kui käske ei tule, läheb see ise ohutusse olekusse (vilkuv kollane).
+- **Veebileht** on juht: see arvutab faasid, režiimi ja jalakäijate fooride oleku. Simulatsioon töötab ka ilma Arduinota.
+- **Arduino** on täitja: see süütab foori A1 tuled vastavalt käskudele. Kui käske ei tule, läheb see ise ohutusse olekusse (vilkuv kollane).
 
 ```mermaid
 flowchart LR
@@ -147,27 +133,25 @@ flowchart LR
     U[Kasutaja<br>nupud ja režiim] --> W
     W[Veebileht<br>script.js<br>juht] -->|JSON-rida USB kaudu<br>Web Serial, 9600 baud| A[Arduino Uno<br>foorid.ino<br>täitja]
     A -->|kinnitus, hoiatus, viga| W
-    A -->|pinnid 7–12| L[LED-moodulid<br>A ja B]
+    A -->|pinnid 9, 8, 7| L[LED-moodul A1]
     W --> E[Ekraan<br>A1, A2, B1, B2, J1–J3]
 ```
 
-**Mis jääb veebi sisse:** jalakäijate foorid, nupud ja A2 arvutatakse ainult veebis. Arduinole saadetakse ainult gruppide A ja B olek.
+Arduinole saadetakse gruppide A ja B olek. Arduino süütab ainult grupi A tuled (moodul A1). Grupi B olekut kasutab see ainult ohutuskontrolliks: A ja B ei tohi olla korraga rohelised. Jalakäijate foorid ja nupud on ainult veebis.
 
 ### Paketid
 
-Iga pakett on üks JSON-rida, mis lõpeb reavahetusega `\n`.
+Iga pakett on üks JSON-rida, mis lõpeb reavahetusega `\n`. Olekud on `R` (punane), `Y` (kollane), `G` (roheline), `RY` (punane + kollane) ja `OFF` (kustus).
 
 | Suund | Millal | Pakett |
 | --- | --- | --- |
-| Arduino → veeb | Arduino käivitub | `{"ready":1,"v":"2026-11-23"}` |
+| Arduino → veeb | Arduino käivitub | `{"ready":1,"v":"2026-12-18"}` |
 | veeb → Arduino | iga faasivahetuse ajal | `{"A":"G","B":"R"}` |
 | veeb → Arduino | iga 2 s, märguanne „veeb töötab” | sama olek uuesti, nt `{"A":"G","B":"R"}` |
 | Arduino → veeb | kui olek muutus | `{"ack":"A:G,B:R"}` |
 | veeb → Arduino | öörežiimis iga sekund | `{"A":"Y","B":"Y"}` ja `{"A":"OFF","B":"OFF"}` vaheldumisi |
 | Arduino → veeb | 5 s jooksul pole pakette tulnud | `{"warn":"timeout"}`, Arduino läheb vilkuvale kollasele |
-| Arduino → veeb | vigane või ohtlik käsk | `{"err":"A ja B ei tohi korraga rohelised olla"}` |
-
-Olekud on `R` (punane), `Y` (kollane), `G` (roheline), `RY` (punane + kollane) ja `OFF` (kustus).
+| Arduino → veeb | ohtlik käsk | `{"err":"A ja B ei tohi korraga rohelised olla"}` |
 
 ### Näide: üks tsükkel hommikurežiimis
 
@@ -175,115 +159,121 @@ Olekud on `R` (punane), `Y` (kollane), `G` (roheline), `RY` (punane + kollane) j
 sequenceDiagram
     participant V as Veebileht
     participant A as Arduino
-    A->>V: {"ready":1,"v":"2026-11-23"}
-    V->>A: {"A":"RY","B":"R"}
-    A->>V: {"ack":"A:RY,B:R"}
+    A->>V: {"ready":1,"v":"2026-12-18"}
+    V->>A: {"A":"RY","B":"Y"}
+    A->>V: {"ack":"A:RY,B:Y"}
     V->>A: {"A":"G","B":"R"}
     A->>V: {"ack":"A:G,B:R"}
     loop iga 2 s
         V->>A: {"A":"G","B":"R"}
     end
-    Note over V: J2 nuppu vajutatakse, A roheline lüheneb
-    V->>A: {"A":"Y","B":"R"}
-    A->>V: {"ack":"A:Y,B:R"}
-    V->>A: {"A":"R","B":"R"}
-    V->>A: {"A":"R","B":"RY"}
+    Note over V: J2 nupp → OOTA, A roheline lüheneb (mitte alla 20 s)
+    V->>A: {"A":"Y","B":"RY"}
+    A->>V: {"ack":"A:Y,B:RY"}
     V->>A: {"A":"R","B":"G"}
     A->>V: {"ack":"A:R,B:G"}
-    Note over V: J2 roheline 7 s, vilkuv 4 s
+    Note over V: J2: roheline 7 s, vilkuv 4 s, kollane 3 s
 ```
 
 Veebilehe logi näitab kõiki pakette: `→` on veebist Arduinole, `←` Arduinost veebi ja `●` sündmus veebis.
 
-## 6. Füüsiline foor: karp ja alus
+## 6. Füüsiline foor: karp
 
-Iga füüsiline foor on valmis LED-moodul (56 × 21 × 11 mm, kolm 5 mm LED-i), mis on papist karbis. Kursuse nõue on, et foor peab kannatama 30 cm kukkumist.
+Füüsiline foor A1 on fooriLED-moodul papist karbis. Kursuse nõue on, et foor peab kannatama 30 cm kukkumist.
 
 ![Karbi lõikeplaan](docs/karp_loikeplaan.png)
 
-**Materjal:** 3 mm lainepapp, kuumliim ja must isoleerteip. Varjukad on lõigatud joogikõrrest.
+**Materjal:** 3 mm paks papp, PVA-liim ja teip.
 
-| Detail (ühe karbi kohta) | Suurus | Kogus |
+| Detail | Suurus | Kogus |
 | --- | --- | --- |
-| Külgede riba | 26 × 222 mm, murdejooned 78, 106, 184, 212 mm | 1 |
-| Esipaneel (2 kihti), augud Ø 6 mm | 31 × 81 mm | 2 |
-| Tagakaas | 31 × 81 mm | 1 |
-| Varjuk (joogikõrs pikuti pooleks) | 8–10 mm | 3 |
+| Esikülg, 3 auku Ø 5 mm (8, 20 ja 32 mm ülevalt, keskel) | 29 × 65 mm | 1 |
+| Tagakülg | 29 × 65 mm | 1 |
+| Küljed (esi- ja tagakülje vahel) | 13 × 65 mm | 2 |
+| Kaas | 29 × 19 mm | 1 |
+| Põhi, juhtmete auk 12 × 8 mm keskel | 29 × 19 mm | 1 |
 
-Karp on seest 75 × 25 × 26 mm ja väljast umbes 81 × 31 × 35 mm. Mooduli alla jääb 15 mm ruumi Dupont-otstele. Juhtmed lähevad välja põhja augu (Ø 10 mm) kaudu ja edasi posti seest.
+Karp on seest 23 × 13 mm, nii et moodul (21 × 11 mm) mahub sisse. LED-ide augud on märgitud mooduli järgi.
 
 **Põrutuskindlus**
 
-- Moodul on kinnitatud vahtteibi ja kuumliimiga.
-- Dupont-otsad on kuumliimiga pinnide külge kinnitatud.
-- Kaabel on karbi sees kinnitusrihmaga kinni, nii et tõmme ei lähe pinnidele.
-- Karp on mähitud isoleerteibiga, mis teeb papi tugevamaks.
+- Tükid on liimitud PVA-liimiga ja kõik servad on kogu pikkuses teibiga kinnitatud.
+- Moodul on karbi sees teibiga esikülje taha kinnitatud, LED-id on aukudes.
+- Juhtmed on karbi sees teibiga seina külge kinnitatud, nii et tõmme ei lähe mooduli pinnidele.
 
-**Alus:** 80 × 80 × 15 mm õõnes papist karp, mille sees on 50–100 g raskust. Post on papist toru (Ø 15 mm), mille sees käivad juhtmed. Posti jalami ümber on neli kolmnurkset tuge.
-
-**Kukkumiskatse:** [täida: kuupäev], foor kukutati 30 cm kõrguselt 3 korda ja see töötas edasi.
+**Kukkumiskatse:** [täida: kuupäev], foor kukutati 30 cm kõrguselt [täida: mitu korda] ja see töötas edasi.
 
 ## 7. Installijuhend
+
+Kõik failid on GitHubis: [coolysn/Arduino_Foor](https://github.com/coolysn/Arduino_Foor).
 
 **Riistvara**
 
 | Komponent | Kogus |
 | --- | --- |
-| Arduino Uno ja USB-kaabel | 1 |
-| Foori LED-moodul (R, Y, G, takistid plaadil) | 2 |
-| Leivaplaat | 1 |
-| Dupont-juhe isane–isane (Arduino → leivaplaat) | 7 |
-| Dupont-juhe isane–emane (leivaplaat → moodul) | 8 |
-| Foorikarp koos alusega | 2 |
+| Arduino Uno ja USB-kaabel (andmekaabel, mitte ainult laadimiseks) | 1 |
+| FooriLED-moodul (R, Y, G, GND, takistid plaadil) | 1 |
+| Väike leivalaud | 1 |
+| Dupont-juhe emas-isas (moodul → leivalaud) | 4 |
+| Dupont-juhe isas-isas (leivalaud → Arduino) | 4 |
+| Foorikarp | 1 |
 
 **Tarkvara**
 
 - [Arduino IDE](https://www.arduino.cc/en/software)
 - Chrome või Edge, sest Web Serial töötab ainult nendes brauserites
+- Kui arvuti Arduinot ei leia: CH340 USB-draiver (AZ-Delivery UNO kasutab CH340 kiipi)
 
 **Sammud**
 
-1. Laadi repo alla: `git clone https://github.com/coolysn/Arduino_Foor.git`
-2. Ühenda moodulid elektriskeemi järgi.
-3. Ava Arduino IDE-s `foorid/foorid.ino`. Vali **Tools → Board → Arduino Uno** ja õige port, seejärel vajuta **Upload**. Pärast üleslaadimist vilguvad mõlemad foorid kollaselt, sest veebileht pole veel ühendatud.
-4. Sulge Arduino IDE **Serial Monitor**. Muidu on port hõivatud ja veebileht ei saa sellega ühendust.
-5. Ava Chrome'is `foor/index.html`.
-6. Vajuta **Ühenda Arduino** ja vali Arduino port.
-7. Kontrolli logist, et seal on rida `← {"ready":1,"v":"2026-11-23"}` ja et füüsilised foorid vahetuvad koos ekraaniga.
+1. Laadi repo alla: `git clone https://github.com/coolysn/Arduino_Foor.git` või GitHubist ZIP-failina.
+2. Ühenda moodul elektriskeemi järgi (leivalaua read 12, 13, 14 → Arduino pinnid 9, 8, 7 ja GND). Tee seda siis, kui USB-kaabel on lahti.
+3. Ühenda Arduino USB-kaabliga arvutisse.
+4. Ava Arduino IDE-s `foorid/foorid.ino`. Vali **Tools → Board → Arduino Uno** ja **Tools → Port** alt Arduino port.
+5. Vajuta **Upload** ja oota teadet **Done uploading**. Foor hakkab kollaselt vilkuma, sest veebileht pole veel ühendatud.
+6. Sulge Arduino IDE **Serial Monitor**, muidu on port hõivatud.
+7. Ava Chrome'is `foor/index.html`.
+8. Vajuta **Ühenda Arduino** ja vali sama port.
+9. Kontrolli logist, et seal on rida `← {"ready":1,"v":"2026-12-18"}` ja et füüsiline foor vahetub koos ekraanil oleva fooriga A1.
 
 **Kui midagi ei tööta**
 
 | Probleem | Lahendus |
 | --- | --- |
-| Ühendamine ebaõnnestub | Sulge Serial Monitor ja teised vahelehed, mis porti kasutavad. |
-| Foorid vilguvad kollaselt, kuigi veeb töötab | Arduino ei saa pakette: kontrolli USB-ühendust ja vajuta uuesti **Ühenda Arduino**. |
-| Logis on `{"err":...}` | Käsk lükati tagasi. Veakirjeldus on paketis. |
-| Mõni tuli ei põle | Kontrolli elektriskeemi tabelist leivaplaadi rida ja seda, kas GND on siinis. |
-| Vale režiim | Vali režiim käsitsi või kontrolli arvuti kella. |
+| Upload: `Access is denied` | Port on hõivatud. Sulge veebileht ja Serial Monitor, proovi uuesti. |
+| Upload: `cannot find the file specified` | Valitud porti pole. Vali **Tools → Port** alt õige port või ühenda USB uuesti. |
+| **Tools → Port** on tühi | Proovi teist USB-kaablit või pesa, paigalda CH340 draiver. |
+| Foor vilgub kollaselt, kuigi veebileht töötab | Arduino ei saa pakette. Vajuta uuesti **Ühenda Arduino**. |
+| Logis on vale versioon või versiooni pole | Plaadil on vana kood. Laadi `foorid/foorid.ino` uuesti üles. |
+| Mõni tuli ei põle või põleb vale värv | Kontrolli juhtmeid elektriskeemi tabeli järgi, eriti mooduli pinnide järjekorda (G, Y, R, GND). |
+| Ükski tuli ei põle | GND-juhe puudub või ei ole sinisel rajal. |
+| Vale režiim | Vali režiim käsitsi või kontrolli arvuti kella ja ajavööndit. |
 
 ## 8. Video kava
 
-Video kestab 2–3 minutit: kõigepealt üldvaade, siis üksikud detailid.
+Video kestab 2–3 minutit: kõigepealt üldvaade, siis üksikud detailid. Ekraan ja füüsiline foor A1 on korraga kaadris.
 
-1. **Üldvaade (20 s):** kaadris on korraga ekraan ja mõlemad füüsilised foorid, mis vahetuvad koos.
-2. **Ristmik (15 s):** skeem või Street View ning see, milline foor millist suunda juhib.
-3. **Hommik (25 s):** A saab pikalt rohelist, sest kesklinna suunas on palju autosid.
-4. **Jalakäija nupp (25 s):** J2 vajutus, „OOTA”, A roheline lüheneb, J2 saab rohelise ja hakkab vilkuma.
-5. **Õhtu (20 s):** A ja B rohelised on peaaegu võrdsed ning jalakäijad saavad rohelise igas tsüklis.
-6. **Öö (10 s):** kollane vilgub ja jalakäijate foorid on kustus. Vesivärava autod annavad teed, sest seal on „Anna teed” märk.
-7. **Ohutus (15 s):** USB lahti ühendamisel läheb Arduino 5 s pärast vilkuvale kollasele.
-8. **Andmed (15 s):** veebilehe logis on paketid ja kinnitused.
-9. **Kukkumiskatse ja karbi sisu (20 s).**
+1. **Üldvaade (20 s):** ekraan ja füüsiline foor vahetuvad koos. A1 on kaardil sinise raamiga märgitud kui füüsiline.
+2. **Ristmik (15 s):** ristmiku skeem ja see, milline foor millist suunda juhib.
+3. **Üleminek (15 s):** A läheb kollaseks samal ajal, kui B läheb punane + kollaseks, ja siis samal hetkel A punaseks ning B roheliseks.
+4. **Hommik (20 s):** A saab pika rohelise, jalakäijad saavad rohelise ainult nupuga.
+5. **Jalakäija nupp (25 s):** J2 vajutus, „OOTA”, A roheline lüheneb, J2 punane + kollane, roheline, vilkuv roheline, kollane.
+6. **Õhtu (15 s):** A ja B rohelised on peaaegu võrdsed ja jalakäijad saavad rohelise igas tsüklis.
+7. **Öö (15 s):** ekraanil ja füüsilisel fooril vilgub kollane samas rütmis, jalakäijate foorid on kustus.
+8. **Ohutus (15 s):** USB lahti ühendamisel läheb Arduino 5 s pärast ise kollasele vilkurile.
+9. **Andmed (15 s):** veebilehe logi, paketid `→` ja kinnitused `←`.
+10. **Füüsiline foor (20 s):** karp lähedalt, juhtmed ja 30 cm kukkumiskatse.
 
 ## 9. Kursuse nõuete täitmine
 
 | Nõue | Kuidas täidetud |
 | --- | --- |
-| Reaalse ristmiku simulatsioon | Gonsiori – Vesivärava ristmik, liikluskorraldus kontrollitud Street View ja uudiste järgi |
-| Vähemalt üks füüsiline foor osaleja kohta | 2 füüsilist foori (A1 ja B) |
-| Vähemalt üks ekraanil töötav foor | A2, B2, J1–J3 |
-| Kaubandusliku välimusega ja põrutuskindel komponent | karbis LED-foor posti ja raske alusega, 30 cm kukkumiskatse |
+| Reaalse ristmiku simulatsioon | Gonsiori – Vesivärava ristmik, 4 autofoori ja 3 jalakäijate foori, liikluskorraldus kontrollitud Street View ja uudiste järgi |
+| Vähemalt üks füüsiline foor osaleja kohta | A1 (fooriLED-moodul, Arduino) |
+| Vähemalt üks ekraanil töötav foor | kõik 7 foori veebilehel |
+| Kaubandusliku välimusega ja põrutuskindel komponent | A1 papist karbis, 30 cm kukkumiskatse |
 | Hommikune, õhtune ja öörežiim | hommik, päev, õhtu ja öö |
+| Tsükli kestus, vilkuv kollane ja nupurežiim veebist | väljad A/B roheline + Rakenda, nupp Öö, nupp Hommik (jaotis 3) |
 | Elektriskeem | jaotis 4 |
 | Andmete liikumise skeem koos pakettidega | jaotis 5 |
 | Installijuhend | jaotis 7 |

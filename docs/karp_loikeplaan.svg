@@ -1,60 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" font-family="Segoe UI, Arial, sans-serif">
-<title>Foorikarbi lõikeplaan papist (üks karp, mõõdud mm)</title>
-<rect width="680" height="430" fill="#ffffff"/>
-<text x="40" y="42" text-anchor="start" font-size="14" font-weight="700" fill="#1d1d1f">Külgede riba 26 × 222 mm</text>
-<text x="196" y="60" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b70">78</text>
-<text x="252" y="60" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b70">106</text>
-<text x="408" y="60" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b70">184</text>
-<text x="464" y="60" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b70">212</text>
-<rect x="40" y="66" width="444" height="52" rx="2" fill="#f1efe8" stroke="#8a877f"/>
-<line x1="196" y1="66" x2="196" y2="118" stroke="#1d1d1f" stroke-dasharray="4 3"/>
-<line x1="252" y1="66" x2="252" y2="118" stroke="#1d1d1f" stroke-dasharray="4 3"/>
-<line x1="408" y1="66" x2="408" y2="118" stroke="#1d1d1f" stroke-dasharray="4 3"/>
-<line x1="464" y1="66" x2="464" y2="118" stroke="#1d1d1f" stroke-dasharray="4 3"/>
-<circle cx="436" cy="92" r="10" fill="#fae0d6" stroke="#d85a30"/>
-<text x="492" y="96" text-anchor="start" font-size="12" font-weight="400" fill="#6b6b70">liimiklapp 10</text>
-<text x="118" y="136" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b70">külg 78</text>
-<text x="224" y="136" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b70">ülemine 28</text>
-<text x="330" y="136" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b70">külg 78</text>
-<text x="436" y="136" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b70">alumine 28 (auk Ø10)</text>
-<text x="40" y="166" text-anchor="start" font-size="14" font-weight="700" fill="#1d1d1f">Paneelid 31 × 81 mm</text>
-<rect x="40" y="176" width="62" height="162" rx="2" fill="#f1efe8" stroke="#8a877f"/>
-<circle cx="71" cy="206" r="6" fill="#fff" stroke="#1d1d1f"/>
-<circle cx="71" cy="242" r="6" fill="#fff" stroke="#1d1d1f"/>
-<circle cx="71" cy="278" r="6" fill="#fff" stroke="#1d1d1f"/>
-<rect x="122" y="176" width="62" height="162" rx="2" fill="#f1efe8" stroke="#8a877f"/>
-<circle cx="153" cy="206" r="6" fill="#fff" stroke="#1d1d1f"/>
-<circle cx="153" cy="242" r="6" fill="#fff" stroke="#1d1d1f"/>
-<circle cx="153" cy="278" r="6" fill="#fff" stroke="#1d1d1f"/>
-<rect x="204" y="176" width="62" height="162" rx="2" fill="#f1efe8" stroke="#8a877f"/>
-<text x="73" y="356" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b70">esipaneel 1</text>
-<text x="73" y="372" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b70">augud Ø6</text>
-<text x="155" y="356" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b70">esipaneel 2</text>
-<text x="155" y="372" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b70">augud Ø6</text>
-<text x="237" y="356" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b70">tagakaas</text>
-<text x="237" y="372" text-anchor="middle" font-size="12" font-weight="400" fill="#6b6b70">aukudeta</text>
-<text x="330" y="166" text-anchor="start" font-size="14" font-weight="700" fill="#1d1d1f">Külgvaade</text>
-<text x="372" y="261" text-anchor="end" font-size="12" font-weight="400" fill="#6b6b70">81 mm</text>
-<rect x="380" y="176" width="12" height="162" fill="#d3d1c7"/>
-<rect x="392" y="176" width="58" height="6" fill="#d3d1c7"/>
-<rect x="444" y="182" width="6" height="156" fill="#d3d1c7"/>
-<rect x="392" y="332" width="13" height="6" fill="#d3d1c7"/><rect x="425" y="332" width="19" height="6" fill="#d3d1c7"/>
-<rect x="392" y="186" width="22" height="112" rx="2" fill="#9fe1cb" stroke="#0f6e56"/>
-<circle cx="388" cy="206" r="5" fill="#e24b4a"/><circle cx="388" cy="242" r="5" fill="#ef9f27"/><circle cx="388" cy="278" r="5" fill="#639922"/>
-<rect x="397" y="300" width="12" height="18" rx="1" fill="#888780"/>
-<path d="M401 318 Q401 330 413 338 L413 402" fill="none" stroke="#d85a30" stroke-width="1.5"/>
-<path d="M405 318 Q406 330 417 338 L417 402" fill="none" stroke="#d85a30" stroke-width="1.5"/>
-<rect x="403" y="340" width="24" height="64" rx="2" fill="none" stroke="#8a877f" stroke-dasharray="3 3"/>
-<line x1="386" y1="190" x2="466" y2="196" stroke="#8a877f" stroke-dasharray="2 2"/>
-<text x="470" y="200" text-anchor="start" font-size="12" font-weight="400" fill="#6b6b70">Esipaneel 2 kihti</text>
-<line x1="410" y1="236" x2="466" y2="236" stroke="#8a877f" stroke-dasharray="2 2"/>
-<text x="470" y="240" text-anchor="start" font-size="12" font-weight="400" fill="#6b6b70">Moodul 56 × 21 × 11</text>
-<line x1="447" y1="276" x2="466" y2="276" stroke="#8a877f" stroke-dasharray="2 2"/>
-<text x="470" y="280" text-anchor="start" font-size="12" font-weight="400" fill="#6b6b70">Tagakaas, teibihing</text>
-<line x1="409" y1="309" x2="466" y2="309" stroke="#8a877f" stroke-dasharray="2 2"/>
-<text x="470" y="313" text-anchor="start" font-size="12" font-weight="400" fill="#6b6b70">Dupont-otsad, 15 mm</text>
-<line x1="425" y1="335" x2="466" y2="345" stroke="#8a877f" stroke-dasharray="2 2"/>
-<text x="470" y="349" text-anchor="start" font-size="12" font-weight="400" fill="#6b6b70">Kaabliauk Ø10</text>
-<line x1="427" y1="385" x2="466" y2="385" stroke="#8a877f" stroke-dasharray="2 2"/>
-<text x="470" y="389" text-anchor="start" font-size="12" font-weight="400" fill="#6b6b70">Juhtmed posti sisse</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" font-family="Segoe UI, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+  <title>Foorikarbi lõikeplaan: 6 eraldi papitükki (3 mm papp), PVA-liim ja teip</title>
+  <rect width="760" height="560" fill="#ffffff"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#1d1d1f">Foorikarp: 6 eraldi tükki paksust papist (3 mm), mõõdud mm</text>
+
+  <!-- tükid, 3 px = 1 mm -->
+  <g fill="#e9d9b8" stroke="#8b6f47" stroke-width="1.2">
+    <rect x="40" y="80" width="87" height="195"/>
+    <rect x="170" y="80" width="87" height="195"/>
+    <rect x="300" y="80" width="39" height="195"/>
+    <rect x="370" y="80" width="39" height="195"/>
+    <rect x="460" y="80" width="87" height="57"/>
+    <rect x="460" y="190" width="87" height="57"/>
+  </g>
+  <!-- augud esiküljel: keskel, 8 / 20 / 32 mm ülevalt, Ø 5 mm -->
+  <g fill="#ffffff" stroke="#2c2c2a" stroke-width="1">
+    <circle cx="83.5" cy="104" r="7.5"/><circle cx="83.5" cy="140" r="7.5"/><circle cx="83.5" cy="176" r="7.5"/>
+  </g>
+  <!-- juhtmete auk põhjas 12 x 8 mm -->
+  <rect x="485.5" y="206.5" width="36" height="24" fill="#ffffff" stroke="#8b6f47" stroke-dasharray="3 2"/>
+
+  <g font-size="14" font-weight="700" fill="#1d1d1f" text-anchor="middle">
+    <text x="83.5" y="66">Esikülg ×1</text>
+    <text x="213.5" y="66">Tagakülg ×1</text>
+    <text x="354" y="66">Küljed ×2</text>
+    <text x="503.5" y="66">Kaas ×1</text>
+    <text x="503.5" y="176">Põhi ×1</text>
+  </g>
+  <g font-size="12" fill="#4b4b50" text-anchor="middle">
+    <text x="83.5" y="294">29 mm</text>
+    <text x="213.5" y="294">29 mm</text>
+    <text x="319.5" y="294">13</text>
+    <text x="389.5" y="294">13</text>
+    <text x="503.5" y="154">29 × 19 mm</text>
+    <text x="503.5" y="264">29 × 19 mm</text>
+  </g>
+  <g font-size="12" fill="#4b4b50" text-anchor="end">
+    <text x="34" y="182">65</text><text x="164" y="182">65</text><text x="294" y="182">65</text>
+  </g>
+  <text x="560" y="222" font-size="12" fill="#4b4b50">auk 12 × 8</text>
+  <text x="560" y="238" font-size="12" fill="#4b4b50">(juhtmed)</text>
+
+  <!-- pealtvaade -->
+  <text x="600" y="66" font-size="14" font-weight="700" fill="#1d1d1f">Pealtvaade</text>
+  <rect x="600" y="80" width="87" height="9" fill="#c9ae85" stroke="#8b6f47"/>
+  <rect x="600" y="137" width="87" height="9" fill="#c9ae85" stroke="#8b6f47"/>
+  <rect x="600" y="89" width="9" height="48" fill="#d3be95" stroke="#8b6f47"/>
+  <rect x="678" y="89" width="9" height="48" fill="#d3be95" stroke="#8b6f47"/>
+  <text x="643.5" y="117" font-size="11" fill="#4b4b50" text-anchor="middle">sees</text>
+  <text x="643.5" y="130" font-size="11" fill="#4b4b50" text-anchor="middle">23 × 13</text>
+  <text x="694" y="88" font-size="11" fill="#4b4b50">esikülg</text>
+  <text x="694" y="146" font-size="11" fill="#4b4b50">tagakülg</text>
+
+  <line x1="24" y1="320" x2="736" y2="320" stroke="#d6d2c8"/>
+  <g font-size="13" fill="#1d1d1f">
+    <text x="24" y="346" font-weight="700">Augud esiküljel</text>
+    <text x="24" y="366">Ø 5 mm, keskel (14,5 mm kummastki servast), 8 · 20 · 32 mm ülevalt</text>
+    <text x="24" y="384" fill="#4b4b50">Märgitud mooduli LED-ide järgi: moodul esikülje taha, täpp iga LED-i kohale.</text>
+    <text x="24" y="414" font-weight="700">Kokkupanek</text>
+    <text x="24" y="434">1. Küljed esikülje taha servadesse (pealtvaade), PVA-liim + teip seestpoolt.</text>
+    <text x="24" y="452">2. Moodul sisse, LED-id aukudesse, juhtmed läbi põhja augu. Moodul kinnitatud teibiga.</text>
+    <text x="24" y="470">3. Põhi, tagakülg ja kaas peale. Iga serv kogu pikkuses teibiga kinni.</text>
+    <text x="24" y="488">4. Juhtmed karbi sees teibiga seina külge, et tõmme ei jõuaks mooduli pinnideni.</text>
+    <text x="24" y="518" fill="#4b4b50">Materjal: 3 mm papp, PVA-liim, teip.</text>
+    <text x="24" y="536" fill="#4b4b50">Teise paksusega papi puhul: esi- ja tagakülje, kaane ja põhja laius + 2 × (paksus − 3 mm).</text>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpmMjdkNjcyOC0wOTBhLTQ0MzUtODQ4Yy1kNGVlNTdjZjFmYWIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaEMQldL0RtVC37doCFxf33sAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpiNWIxOWFiOS0yMjVkLTRlNWEtODgzMC0wNTk2YjEwYzgwYTVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNomQdQdYaugKDYbG9k6S+qVwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggwsdN5G5fmS1Juvtv0J5ZXpA64dW29sHKhc+wDhAGo0ikZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaFZklxpl0WuqNGNJ1WlNVscAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIJtusqh33SLOGZsI6DuXGb6SNy+myficjcI3Bnyb41GoZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQ/hZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmYyN2Q2NzI4LTA5MGEtNDQzNS04NDhjLWQ0ZWU1N2NmMWZhYi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmYwZGM2NmY1LTM5NmYtNDA4Yy1hNWU5LWE4ZThkNTljOGFiNXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDCx03kbl+ZLUm6+2/QnllekDrh1bb2wcqFz7AOEAajSKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg28zcRxUz4Ye+VYjlDbwUQM05YLX4EMJGpZcQbTngrGGiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggGUx2duJoFzCn+662aSjXwToSFhF64HeCsjY+2PD9u9J0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQOF3RVbglJr4mfghtpniFjuWLnJCgl5qFOt8okIDJjpeUoSDnqAMMF5i03MDfL4c1ZQUIwIVoZWOi8GZTFTbYak=</c2pa:manifest></metadata></svg>

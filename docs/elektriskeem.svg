@@ -1,67 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" font-family="Segoe UI, Arial, sans-serif">
-  <title>Elektriskeem: Arduino Uno, leivaplaat ja kaks foori LED-moodulit</title>
-  <rect width="760" height="500" fill="#ffffff"/>
-  <text x="24" y="34" font-size="17" font-weight="700" fill="#1d1d1f">Elektriskeem: Arduino → leivaplaat → foorimoodulid</text>
-  <rect x="300" y="64" width="160" height="336" rx="8" fill="none" stroke="#9a978f" stroke-width="1.5"/>
-  <text x="380" y="86" text-anchor="middle" font-size="14" font-weight="700" fill="#1d1d1f">Leivaplaat</text>
-  <rect x="316" y="374" width="128" height="12" rx="3" fill="#dbeafe" stroke="#3b82f6"/>
-  <text x="380" y="366" text-anchor="middle" font-size="11" fill="#6b6b70">sinine (−) rada = GND</text>
-  <line x1="204" y1="110" x2="316" y2="110" stroke="#d92d20" stroke-width="3"/>
-  <line x1="316" y1="110" x2="444" y2="110" stroke="#e4e2dc" stroke-width="6" stroke-linecap="round"/>
-  <line x1="444" y1="110" x2="556" y2="110" stroke="#d92d20" stroke-width="3"/>
-  <circle cx="316" cy="110" r="4" fill="#9a978f"/><circle cx="444" cy="110" r="4" fill="#9a978f"/>
-  <text x="380" y="103" text-anchor="middle" font-size="11" fill="#6b6b70">rida 12 (a12 ↔ e12)</text>
-  <line x1="204" y1="140" x2="316" y2="140" stroke="#e8a300" stroke-width="3"/>
-  <line x1="316" y1="140" x2="444" y2="140" stroke="#e4e2dc" stroke-width="6" stroke-linecap="round"/>
-  <line x1="444" y1="140" x2="556" y2="140" stroke="#e8a300" stroke-width="3"/>
-  <circle cx="316" cy="140" r="4" fill="#9a978f"/><circle cx="444" cy="140" r="4" fill="#9a978f"/>
-  <text x="380" y="133" text-anchor="middle" font-size="11" fill="#6b6b70">rida 13 (a13 ↔ e13)</text>
-  <line x1="204" y1="170" x2="316" y2="170" stroke="#16a34a" stroke-width="3"/>
-  <line x1="316" y1="170" x2="444" y2="170" stroke="#e4e2dc" stroke-width="6" stroke-linecap="round"/>
-  <line x1="444" y1="170" x2="556" y2="170" stroke="#16a34a" stroke-width="3"/>
-  <circle cx="316" cy="170" r="4" fill="#9a978f"/><circle cx="444" cy="170" r="4" fill="#9a978f"/>
-  <text x="380" y="163" text-anchor="middle" font-size="11" fill="#6b6b70">rida 14 (a14 ↔ e14)</text>
-  <line x1="204" y1="290" x2="316" y2="290" stroke="#d92d20" stroke-width="3"/>
-  <line x1="316" y1="290" x2="444" y2="290" stroke="#e4e2dc" stroke-width="6" stroke-linecap="round"/>
-  <line x1="444" y1="290" x2="556" y2="290" stroke="#d92d20" stroke-width="3"/>
-  <circle cx="316" cy="290" r="4" fill="#9a978f"/><circle cx="444" cy="290" r="4" fill="#9a978f"/>
-  <text x="380" y="283" text-anchor="middle" font-size="11" fill="#6b6b70">rida 3 (a3 ↔ e3)</text>
-  <line x1="204" y1="320" x2="316" y2="320" stroke="#e8a300" stroke-width="3"/>
-  <line x1="316" y1="320" x2="444" y2="320" stroke="#e4e2dc" stroke-width="6" stroke-linecap="round"/>
-  <line x1="444" y1="320" x2="556" y2="320" stroke="#e8a300" stroke-width="3"/>
-  <circle cx="316" cy="320" r="4" fill="#9a978f"/><circle cx="444" cy="320" r="4" fill="#9a978f"/>
-  <text x="380" y="313" text-anchor="middle" font-size="11" fill="#6b6b70">rida 4 (a4 ↔ e4)</text>
-  <line x1="204" y1="350" x2="316" y2="350" stroke="#16a34a" stroke-width="3"/>
-  <line x1="316" y1="350" x2="444" y2="350" stroke="#e4e2dc" stroke-width="6" stroke-linecap="round"/>
-  <line x1="444" y1="350" x2="556" y2="350" stroke="#16a34a" stroke-width="3"/>
-  <circle cx="316" cy="350" r="4" fill="#9a978f"/><circle cx="444" cy="350" r="4" fill="#9a978f"/>
-  <text x="380" y="343" text-anchor="middle" font-size="11" fill="#6b6b70">rida 5 (a5 ↔ e5)</text>
-  <path d="M204 380H316M444 380H556M500 380V200H556" fill="none" stroke="#6b6b70" stroke-width="3"/>
-  <circle cx="500" cy="380" r="4" fill="#6b6b70"/>
-  <rect x="24" y="64" width="180" height="356" rx="8" fill="none" stroke="#9a978f" stroke-width="1.5"/>
-  <text x="114" y="90" text-anchor="middle" font-size="14" font-weight="700" fill="#1d1d1f">Arduino Uno</text>
-  <text x="192" y="115" text-anchor="end" font-size="14" fill="#1d1d1f">pin 9</text>
-  <text x="192" y="145" text-anchor="end" font-size="14" fill="#1d1d1f">pin 8</text>
-  <text x="192" y="175" text-anchor="end" font-size="14" fill="#1d1d1f">pin 7</text>
-  <text x="192" y="295" text-anchor="end" font-size="14" fill="#1d1d1f">pin 10</text>
-  <text x="192" y="325" text-anchor="end" font-size="14" fill="#1d1d1f">pin 11</text>
-  <text x="192" y="355" text-anchor="end" font-size="14" fill="#1d1d1f">pin 12</text>
-  <text x="192" y="385" text-anchor="end" font-size="14" fill="#1d1d1f">GND</text>
-  <text x="114" y="408" text-anchor="middle" font-size="12" fill="#6b6b70">USB: toide ja andmed</text>
-  <rect x="556" y="64" width="180" height="156" rx="8" fill="none" stroke="#9a978f" stroke-width="1.5"/>
-  <text x="646" y="88" text-anchor="middle" font-size="14" font-weight="700" fill="#1d1d1f">Moodul A (A1)</text>
-  <text x="724" y="205" text-anchor="end" font-size="11" fill="#6b6b70">takistid plaadil</text>
-  <rect x="556" y="244" width="180" height="156" rx="8" fill="none" stroke="#9a978f" stroke-width="1.5"/>
-  <text x="646" y="268" text-anchor="middle" font-size="14" font-weight="700" fill="#1d1d1f">Moodul B (B1, Vesivärava)</text>
-  <text x="724" y="385" text-anchor="end" font-size="11" fill="#6b6b70">takistid plaadil</text>
-  <text x="568" y="115" font-size="14" fill="#1d1d1f">R</text>
-  <text x="568" y="145" font-size="14" fill="#1d1d1f">Y</text>
-  <text x="568" y="175" font-size="14" fill="#1d1d1f">G</text>
-  <text x="568" y="205" font-size="14" fill="#1d1d1f">GND</text>
-  <text x="568" y="295" font-size="14" fill="#1d1d1f">R</text>
-  <text x="568" y="325" font-size="14" fill="#1d1d1f">Y</text>
-  <text x="568" y="355" font-size="14" fill="#1d1d1f">G</text>
-  <text x="568" y="385" font-size="14" fill="#1d1d1f">GND</text>
-  <text x="24" y="452" font-size="13" fill="#6b6b70">Pinnid 2, 3, 4 on varuks (A2 on ainult veebis). Pinnid 5 ja 6 hoitakse LOW (vana kodutöö jalakäija foor).</text>
-  <text x="24" y="474" font-size="13" fill="#6b6b70">Juhtmed: Arduino → leivaplaat isane–isane, leivaplaat → moodul isane–emane Dupont.</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 530" font-family="Segoe UI, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+  <title>Elektriskeem: Arduino Uno, leivalaud ja fooriLED-moodul A1</title>
+  <rect width="760" height="530" fill="#ffffff"/>
+  <text x="24" y="36" font-size="17" font-weight="700" fill="#1d1d1f">Elektriskeem: Arduino Uno → leivalaud → fooriLED-moodul A1</text>
+
+  <!-- ===== Arduino Uno ===== -->
+  <rect x="12" y="300" width="22" height="44" rx="3" fill="#b8bcc2" stroke="#8a8f96"/>
+  <rect x="24" y="70" width="180" height="370" rx="10" fill="#1f5fa6"/>
+  <text x="44" y="102" font-size="15" font-weight="700" fill="#ffffff">Arduino Uno</text>
+  <rect x="186" y="118" width="14" height="182" rx="2" fill="#16161a"/>
+  <g font-size="13" fill="#ffffff" text-anchor="end">
+    <text x="178" y="144">pin 7</text>
+    <text x="178" y="184">pin 8</text>
+    <text x="178" y="224">pin 9</text>
+    <text x="178" y="284">GND</text>
+  </g>
+  <g fill="#d4af37">
+    <rect x="190" y="136" width="7" height="7"/><rect x="190" y="176" width="7" height="7"/>
+    <rect x="190" y="216" width="7" height="7"/><rect x="190" y="276" width="7" height="7"/>
+  </g>
+  <rect x="80" y="200" width="56" height="56" rx="3" fill="#16161a"/>
+  <text x="44" y="424" font-size="11.5" fill="#cfe0f5">USB: toide ja andmed</text>
+
+  <!-- ===== Leivalaud ===== -->
+  <rect x="268" y="70" width="160" height="370" rx="8" fill="#f4f2ee" stroke="#b9b5ab" stroke-width="1.5"/>
+  <text x="348" y="96" text-anchor="middle" font-size="14" font-weight="700" fill="#1d1d1f">Leivalaud</text>
+  <g stroke="#d6d2c8" stroke-width="10" stroke-linecap="round">
+    <line x1="292" y1="140" x2="404" y2="140"/>
+    <line x1="292" y1="180" x2="404" y2="180"/>
+    <line x1="292" y1="220" x2="404" y2="220"/>
+  </g>
+  <g font-size="11" fill="#6b6b70" text-anchor="middle">
+    <text x="348" y="128">rida 14 (e14 ↔ a14)</text>
+    <text x="348" y="168">rida 13 (e13 ↔ a13)</text>
+    <text x="348" y="208">rida 12 (e12 ↔ a12)</text>
+    <text x="348" y="266">sinine (−) rada = GND</text>
+    <text x="348" y="424">read a–e on ühendatud</text>
+  </g>
+  <rect x="286" y="274" width="124" height="12" rx="3" fill="#dbeafe" stroke="#3b82f6"/>
+
+  <!-- ===== Juhtmed ===== -->
+  <g fill="none" stroke-width="3" stroke-linejoin="round">
+    <!-- Arduino -> leivalaud -->
+    <path d="M200 140H292" stroke="#16a34a"/>
+    <path d="M200 180H292" stroke="#e8a300"/>
+    <path d="M200 220H292" stroke="#d92d20"/>
+    <path d="M200 280H286" stroke="#4b4b50"/>
+    <!-- leivalaud -> moodul (pinnid alt) -->
+    <path d="M404 140H500V420H607V398" stroke="#16a34a"/>
+    <path d="M404 180H485V434H629V398" stroke="#e8a300"/>
+    <path d="M404 220H470V448H651V398" stroke="#d92d20"/>
+    <path d="M410 280H455V462H673V398" stroke="#4b4b50"/>
+  </g>
+  <g fill="#8a877f">
+    <circle cx="292" cy="140" r="4"/><circle cx="404" cy="140" r="4"/>
+    <circle cx="292" cy="180" r="4"/><circle cx="404" cy="180" r="4"/>
+    <circle cx="292" cy="220" r="4"/><circle cx="404" cy="220" r="4"/>
+    <circle cx="286" cy="280" r="4"/><circle cx="410" cy="280" r="4"/>
+  </g>
+  <g font-size="11" fill="#6b6b70">
+    <text x="234" y="128" text-anchor="middle">isas-isas</text>
+    <text x="520" y="132">emas-isas</text>
+  </g>
+
+  <!-- ===== FooriLED-moodul (nagu päris moodul: must plaat, 3 LED-i, jalg, 4 pinni) ===== -->
+  <text x="640" y="62" text-anchor="middle" font-size="14" font-weight="700" fill="#1d1d1f">FooriLED-moodul A1</text>
+  <rect x="600" y="70" width="80" height="182" rx="8" fill="#1c1c1e"/>
+  <circle cx="640" cy="110" r="22" fill="#3a1414"/><circle cx="640" cy="110" r="18" fill="#e5322d"/><circle cx="633" cy="103" r="5" fill="#ffffff" opacity="0.45"/>
+  <circle cx="640" cy="162" r="22" fill="#3a3214"/><circle cx="640" cy="162" r="18" fill="#f2c200"/><circle cx="633" cy="155" r="5" fill="#ffffff" opacity="0.45"/>
+  <circle cx="640" cy="214" r="22" fill="#143a1c"/><circle cx="640" cy="214" r="18" fill="#22b14c"/><circle cx="633" cy="207" r="5" fill="#ffffff" opacity="0.45"/>
+  <g fill="#9a9a9f"><rect x="632" y="134" width="16" height="5" rx="1"/><rect x="632" y="186" width="16" height="5" rx="1"/><rect x="632" y="238" width="16" height="5" rx="1"/></g>
+  <rect x="628" y="252" width="24" height="80" fill="#1c1c1e"/>
+  <rect x="584" y="330" width="112" height="44" rx="4" fill="#1c1c1e"/>
+  <circle cx="597" cy="344" r="6" fill="#ffffff"/><circle cx="683" cy="344" r="6" fill="#ffffff"/>
+  <g font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <text x="607" y="368">G</text><text x="629" y="368">Y</text><text x="651" y="368">R</text><text x="673" y="368">GND</text>
+  </g>
+  <rect x="596" y="374" width="88" height="10" fill="#0e0e10"/>
+  <g stroke="#c9a227" stroke-width="3"><line x1="607" y1="384" x2="607" y2="398"/><line x1="629" y1="384" x2="629" y2="398"/><line x1="651" y1="384" x2="651" y2="398"/><line x1="673" y1="384" x2="673" y2="398"/></g>
+  <text x="704" y="150" font-size="11" fill="#6b6b70">takistid</text>
+  <text x="704" y="164" font-size="11" fill="#6b6b70">plaadil</text>
+
+  <!-- ===== Selgitus ===== -->
+  <text x="24" y="494" font-size="12" fill="#4b4b50">Ühendatud on üks moodul (A1). Kood kasutab selle jaoks pinne 7, 8, 9 ja GND. A2, B1, B2 ja jalakäijate foorid on ainult veebis.</text>
+  <text x="24" y="514" font-size="12" fill="#4b4b50">Juhtmed: Arduino → leivalaud isas-isas, leivalaud → moodul emas-isas Dupont. Mooduli pinnide järjekord on G, Y, R, GND.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphMWE5YTcxYS1iMDdlLTRkNzAtOTI2Yy0xMDA5NjU2NmEyMDkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaMXt2Ez1ulED9J4bgDX2g8AAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2NTgxMTI0Yi1kZTI3LTQ3ODctOTIxMy1lMDI2MTkwNjQ2ZDhscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNofomnTj0hqbaWrVS8O2+r3wAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg65QJN4u2Q/qm/45wVy6yWMZcCwpR9r7rQ5yWSQLWH4SkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaPIs2hQbrn/V5+B8kGx3TaQAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIKt1qUyAQ47x9ELUve9g3EEAcz0FI22Dp5v5dRL0Nmw2ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRW3Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmExYTlhNzFhLWIwN2UtNGQ3MC05MjZjLTEwMDk2NTY2YTIwOS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmExYThiNGUyLTVmYzUtNDgwNS05NGVlLWRmNWExZDJjOTFmZnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDrlAk3i7ZD+qb/jnBXLrJYxlwLClH2vutDnJZJAtYfhKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg5DuiHGDB4tncP1huwVQjhrozRwMulfBP+KhToEyyZ4uiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggv6AK7GCLgH3v+x42FiRJptupUvN00WvAEzA1cpfLKGF0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQJXgnF2anoZKMuOSUlsJx4SUDgpCBGVlNb72OW/KwSlUv/8bT2BIXR61v8dc1R/EEOcyLhx8zwIPCFn6Mz8FIow=</c2pa:manifest></metadata></svg>

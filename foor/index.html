@@ -73,7 +73,7 @@
       <span class="label" style="left:41%; top:76%; writing-mode: vertical-rl">J. Vilmsi</span>
 
       <!-- Autode foorid: A1 ja A2 = grupp A, B1 ja B2 = grupp B (sama tsükkel grupi sees) -->
-      <div class="tl" id="tl-A1" style="left:20%; top:64%"><div class="lamp r"></div><div class="lamp y"></div><div class="lamp g"></div><div class="name">A1</div></div>
+      <div class="tl physical" id="tl-A1" style="left:20%; top:64%" title="Füüsiline foor: LED-moodul Arduinol (pinnid 9, 8, 7)"><div class="phys-badge">füüsiline</div><div class="lamp r"></div><div class="lamp y"></div><div class="lamp g"></div><div class="name">A1</div></div>
       <div class="tl" id="tl-A2" style="left:74%; top:21%"><div class="lamp r"></div><div class="lamp y"></div><div class="lamp g"></div><div class="name">A2</div></div>
       <div class="tl" id="tl-B"  style="left:33%; top:7%"><div class="lamp r"></div><div class="lamp y"></div><div class="lamp g"></div><div class="name">B1</div></div>
       <div class="tl" id="tl-B2" style="left:62%; top:75%"><div class="lamp r"></div><div class="lamp y"></div><div class="lamp g"></div><div class="name">B2</div></div>
@@ -82,11 +82,11 @@
       <div class="sign-noright" style="left:82%; top:22%" title="Parempööre keelatud">↱</div>
 
       <!-- Jalakäijate foorid kaardil -->
-      <div class="pl" id="map-J1" style="left:62%; top:24%"><div class="lamp r"><svg class="ico"><use href="#ico-seis"/></svg></div><div class="lamp g"><svg class="ico"><use href="#ico-kond"/></svg></div><div class="name">J1</div></div>
-      <div class="pl" id="map-J2" style="left:29%; top:23%"><div class="lamp r"><svg class="ico"><use href="#ico-seis"/></svg></div><div class="lamp g"><svg class="ico"><use href="#ico-kond"/></svg></div><div class="name">J2</div></div>
-      <div class="pl" id="map-J3" style="left:33%; top:65%"><div class="lamp r"><svg class="ico"><use href="#ico-seis"/></svg></div><div class="lamp g"><svg class="ico"><use href="#ico-kond"/></svg></div><div class="name">J3</div></div>
+      <div class="pl" id="map-J1" style="left:62%; top:24%"><div class="lamp r"><svg class="ico"><use href="#ico-seis"/></svg></div><div class="lamp y"></div><div class="lamp g"><svg class="ico"><use href="#ico-kond"/></svg></div><div class="name">J1</div></div>
+      <div class="pl" id="map-J2" style="left:29%; top:23%"><div class="lamp r"><svg class="ico"><use href="#ico-seis"/></svg></div><div class="lamp y"></div><div class="lamp g"><svg class="ico"><use href="#ico-kond"/></svg></div><div class="name">J2</div></div>
+      <div class="pl" id="map-J3" style="left:33%; top:65%"><div class="lamp r"><svg class="ico"><use href="#ico-seis"/></svg></div><div class="lamp y"></div><div class="lamp g"><svg class="ico"><use href="#ico-kond"/></svg></div><div class="name">J3</div></div>
     </div>
-    <p class="note">Skeem on lihtsustatud. A2 suunal on parempööre keelatud. Gonsiori: kesklinna suunas 2 rada, Lasnamäe suunas 1 rada (muutsuunaline liiklus lõpetati 2026. aasta juunis). Öösel vilgub kollane ja Vesivärava (B) annab teed. Ratturid kasutavad jalakäijate foore.</p>
+    <p class="note"><span class="phys-key"></span> A1 on ka füüsiline foor (LED-moodul Arduinol). Skeem on lihtsustatud. A2 suunal on parempööre keelatud. Gonsiori: kesklinna suunas 2 rada, Lasnamäe suunas 1 rada (muutsuunaline liiklus lõpetati 2026. aasta juunis). Öösel vilgub kollane ja Vesivärava (B) annab teed. Ratturid kasutavad jalakäijate foore.</p>
   </section>
 
   <section style="display:grid; gap:20px; align-content:start">
@@ -105,6 +105,13 @@
         <button data-mode="evening">Õhtu</button>
         <button data-mode="night">Öö</button>
       </div>
+      <div class="row timing" id="timing">
+        <label>A roheline <input type="number" id="inGreenA" min="15" max="120" step="1"> s</label>
+        <label>B roheline <input type="number" id="inGreenB" min="15" max="120" step="1"> s</label>
+        <button id="applyTiming">Rakenda</button>
+        <span class="cycle">Tsükkel: <b id="cycleLen">–</b></span>
+      </div>
+      <p class="note">Fooritsükli kestus: muudab praeguse režiimi rohelise aegu (15–120 s). Tsükkel = A roheline + B roheline + 2 × 3 s üleminekut.</p>
     </div>
 
     <div class="panel">

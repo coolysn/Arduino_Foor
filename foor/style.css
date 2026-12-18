@@ -53,6 +53,7 @@
               display: grid; place-items: center; font-size: 12px; }
   .pl .r.on { background: var(--red); }
   .pl .g.on { background: var(--green); }
+  .pl .y.on { background: var(--yellow); }
   .pl .name { color: #fff; font-size: 10px; font-weight: 700; }
 
   /* Juhtpaneel */
@@ -67,13 +68,14 @@
   button.primary { background: #1f5eff; color: #fff; border-color: #1f5eff; }
   button:disabled { opacity: .45; cursor: not-allowed; }
   .peds { display: grid; gap: 10px; }
-  .ped { display: grid; grid-template-columns: 70px 1fr auto; align-items: center; gap: 12px;
+  .ped { display: grid; grid-template-columns: 100px 1fr auto; align-items: center; gap: 12px;
          padding: 10px; border: 1px solid #ebe8e2; border-radius: 10px; }
   .ped .big { display: flex; gap: 4px; background: #111; padding: 5px; border-radius: 6px; width: max-content; }
   .ped .big .lamp { width: 26px; height: 26px; border-radius: 5px; background: var(--off);
                     display: grid; place-items: center; font-size: 16px; }
   .ped .big .r.on { background: var(--red); }
   .ped .big .g.on { background: var(--green); }
+  .ped .big .y.on { background: var(--yellow); }
   .ped .info { font-size: 13px; color: var(--muted); }
   .ped .info b { color: var(--ink); }
   .wait { display: inline-block; margin-left: 6px; padding: 1px 6px; border-radius: 4px;
@@ -86,6 +88,12 @@
          overflow-y: auto; background: #18181b; color: #e4e4e7; border-radius: 8px; padding: 8px; }
   .log .out { color: #93c5fd; } .log .in { color: #86efac; } .log .ev { color: #fcd34d; }
   .log .err { color: #fca5a5; }
+  .timing { align-items: center; }
+  .timing label { font-size: 14px; display: flex; align-items: center; gap: 6px; }
+  .timing input { font: inherit; font-size: 14px; width: 64px; padding: 5px 6px;
+    border: 1px solid #d0cdc6; border-radius: 6px; }
+  .timing input:disabled { opacity: .45; }
+  .timing .cycle { font-size: 14px; color: var(--muted); }
   .note { font-size: 12px; color: var(--muted); margin-top: 8px; }
 
 /* Liikumissuuna nooled */
@@ -114,3 +122,9 @@
                 font-size: 13px; font-weight: 800; color: #111; overflow: hidden; }
 .sign-noright::after { content: ""; position: absolute; width: 140%; height: 3px; background: var(--red);
                        transform: rotate(-45deg); }
+
+/* Füüsiliselt ehitatud foor (A1): sinine raam ja silt */
+.tl.physical { outline: 3px solid #1f5eff; outline-offset: 3px; box-shadow: 0 0 0 8px rgba(31, 94, 255, 0.18); }
+.tl.physical .phys-badge { position: absolute; bottom: calc(100% + 8px); left: 50%; transform: translateX(-50%);
+  background: #1f5eff; color: #fff; font-size: 10px; font-weight: 700; padding: 2px 6px; border-radius: 4px; white-space: nowrap; }
+.phys-key { display: inline-block; width: 10px; height: 10px; border: 2px solid #1f5eff; border-radius: 2px; vertical-align: -1px; }
